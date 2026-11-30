@@ -10,9 +10,9 @@
    "manual_verdict": null,
    "note": "",
    "before": 3664,
-   "after": 8021,
+   "after": 7984,
    "verdict": "helped",
-   "effect_pct": 119
+   "effect_pct": 118
   },
   {
    "id": 2,
@@ -38,9 +38,9 @@
    "manual_verdict": null,
    "note": "",
    "before": 1076,
-   "after": 5578,
+   "after": 5421,
    "verdict": "helped",
-   "effect_pct": 418
+   "effect_pct": 404
   },
   {
    "id": 4,
@@ -94,7 +94,7 @@
    "manual_verdict": null,
    "note": "",
    "before": 0,
-   "after": 157,
+   "after": 152,
    "verdict": "helped",
    "effect_pct": 100
   },
@@ -107,8 +107,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2990,
-   "after": 7658,
-   "effect_pct": 156,
+   "after": 8160,
+   "effect_pct": 173,
    "verdict": "helped",
    "note": "auto"
   },
@@ -121,8 +121,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 6739,
-   "after": 20872,
-   "effect_pct": 210,
+   "after": 20356,
+   "effect_pct": 202,
    "verdict": "helped",
    "note": "auto"
   },
@@ -135,8 +135,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 1089,
-   "after": 3898,
-   "effect_pct": 258,
+   "after": 3746,
+   "effect_pct": 244,
    "verdict": "helped",
    "note": "auto"
   },
@@ -163,8 +163,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 1054,
-   "after": 449,
-   "effect_pct": -57,
+   "after": 435,
+   "effect_pct": -59,
    "verdict": "hurt",
    "note": "auto"
   },
@@ -177,8 +177,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2942,
-   "after": 2072,
-   "effect_pct": -30,
+   "after": 2032,
+   "effect_pct": -31,
    "verdict": "hurt",
    "note": "auto"
   },
@@ -191,8 +191,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 307,
-   "after": 48,
-   "effect_pct": -84,
+   "after": 46,
+   "effect_pct": -85,
    "verdict": "hurt",
    "note": "auto"
   },
@@ -205,8 +205,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 65,
-   "after": 373,
-   "effect_pct": 473,
+   "after": 359,
+   "effect_pct": 453,
    "verdict": "helped",
    "note": "auto"
   },
@@ -233,7 +233,7 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2700,
-   "after": 241,
+   "after": 232,
    "effect_pct": -91,
    "verdict": "hurt",
    "note": "auto"
@@ -247,8 +247,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 60,
-   "after": 508,
-   "effect_pct": 747,
+   "after": 494,
+   "effect_pct": 724,
    "verdict": "helped",
    "note": "auto"
   },
@@ -261,7 +261,7 @@
    "status": "open",
    "manual_verdict": null,
    "before": 0,
-   "after": 70,
+   "after": 67,
    "effect_pct": 100,
    "verdict": "helped",
    "note": "auto"
