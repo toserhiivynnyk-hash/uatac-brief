@@ -10,9 +10,9 @@
    "manual_verdict": null,
    "note": "",
    "before": 3664,
-   "after": 7898,
+   "after": 7873,
    "verdict": "helped",
-   "effect_pct": 116
+   "effect_pct": 115
   },
   {
    "id": 2,
@@ -24,7 +24,7 @@
    "manual_verdict": null,
    "note": "",
    "before": 0,
-   "after": 1038,
+   "after": 1161,
    "verdict": "helped",
    "effect_pct": 100
   },
@@ -38,9 +38,9 @@
    "manual_verdict": null,
    "note": "",
    "before": 1076,
-   "after": 5562,
+   "after": 5769,
    "verdict": "helped",
-   "effect_pct": 417
+   "effect_pct": 436
   },
   {
    "id": 4,
@@ -94,7 +94,7 @@
    "manual_verdict": null,
    "note": "",
    "before": 0,
-   "after": 143,
+   "after": 135,
    "verdict": "helped",
    "effect_pct": 100
   },
@@ -107,8 +107,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2990,
-   "after": 7762,
-   "effect_pct": 160,
+   "after": 7301,
+   "effect_pct": 144,
    "verdict": "helped",
    "note": "auto"
   },
@@ -121,8 +121,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 6739,
-   "after": 20136,
-   "effect_pct": 199,
+   "after": 19609,
+   "effect_pct": 191,
    "verdict": "helped",
    "note": "auto"
   },
@@ -135,8 +135,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 1089,
-   "after": 3932,
-   "effect_pct": 261,
+   "after": 3725,
+   "effect_pct": 242,
    "verdict": "helped",
    "note": "auto"
   },
@@ -163,8 +163,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 1054,
-   "after": 540,
-   "effect_pct": -49,
+   "after": 860,
+   "effect_pct": -18,
    "verdict": "hurt",
    "note": "auto"
   },
@@ -177,8 +177,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2942,
-   "after": 2009,
-   "effect_pct": -32,
+   "after": 2230,
+   "effect_pct": -24,
    "verdict": "hurt",
    "note": "auto"
   },
@@ -191,9 +191,9 @@
    "status": "open",
    "manual_verdict": null,
    "before": 307,
-   "after": 345,
-   "effect_pct": 12,
-   "verdict": "neutral",
+   "after": 535,
+   "effect_pct": 74,
+   "verdict": "helped",
    "note": "auto"
   },
   {
@@ -205,8 +205,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 65,
-   "after": 362,
-   "effect_pct": 457,
+   "after": 366,
+   "effect_pct": 463,
    "verdict": "helped",
    "note": "auto"
   },
@@ -233,7 +233,7 @@
    "status": "open",
    "manual_verdict": null,
    "before": 2700,
-   "after": 213,
+   "after": 212,
    "effect_pct": -92,
    "verdict": "hurt",
    "note": "auto"
@@ -247,8 +247,8 @@
    "status": "open",
    "manual_verdict": null,
    "before": 60,
-   "after": 605,
-   "effect_pct": 908,
+   "after": 881,
+   "effect_pct": 1368,
    "verdict": "helped",
    "note": "auto"
   },
@@ -261,7 +261,7 @@
    "status": "open",
    "manual_verdict": null,
    "before": 0,
-   "after": 61,
+   "after": 56,
    "effect_pct": 100,
    "verdict": "helped",
    "note": "auto"
@@ -289,7 +289,7 @@
    "status": "open",
    "manual_verdict": null,
    "before": 0,
-   "after": 104,
+   "after": 84,
    "effect_pct": 100,
    "verdict": "helped",
    "note": "auto"
@@ -320,6 +320,34 @@
    "after": 0,
    "effect_pct": 0,
    "verdict": "neutral",
+   "note": "auto"
+  },
+  {
+   "id": 24,
+   "created": "2026-12-14",
+   "channel_key": "Інше: homescreen",
+   "owner": "Serhii",
+   "action": "Інше: homescreen 0 ₴ проти 17 350 ₴ — перезапустити розсилки.",
+   "status": "open",
+   "manual_verdict": null,
+   "before": 0,
+   "after": null,
+   "effect_pct": null,
+   "verdict": "pending",
+   "note": "auto"
+  },
+  {
+   "id": 25,
+   "created": "2026-12-14",
+   "channel_key": "TikTok органіка (Лера)",
+   "owner": "Лера",
+   "action": "TikTok органіка (Лера) 0 ₴ проти 7 780 ₴ — перезапустити розсилки.",
+   "status": "open",
+   "manual_verdict": null,
+   "before": 0,
+   "after": null,
+   "effect_pct": null,
+   "verdict": "pending",
    "note": "auto"
   }
  ]
